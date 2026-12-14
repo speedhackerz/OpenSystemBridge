@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+/data/photo.jpg
+/data/audio.wav
+/data/audio.tmp.wav

@@ -1,0 +1,117 @@
+# OpenSystemBridge configuration.
+# All values are documented in README.md.
+# enabled = true means "check this item"; enabled = false disables it.
+# interval is the polling interval in seconds.
+
+[server]
+host = "0.0.0.0"
+port = 8080
+title = "OpenSystemBridge"
+refresh_seconds = 10
+
+[colors]
+# All colors must be hex strings. Dark mode only.
+background = "#000000"
+panel = "#1b1b1b"
+text = "#ffffff"
+accent = "#c8c8c8"
+available = "#2ecc71"
+unavailable = "#e74c3c"
+border = "#343434"
+
+[general]
+command_timeout = 5
+oui_lookup = true
+oui_timeout = 2
+distance_exponent = 2.0
+tx_power_dbm = -59.0
+max_items = 200
+
+[checks.hostname]
+interval = 10
+enabled = true
+
+[checks.wifi]
+interval = 30
+enabled = true
+
+[checks.bluetooth]
+interval = 30
+enabled = true
+
+[checks.system]
+interval = 30
+enabled = true
+
+[checks.memory]
+interval = 5
+enabled = true
+
+[checks.disk]
+interval = 30
+enabled = true
+
+[checks.cpu]
+interval = 5
+enabled = true
+
+[checks.gpu]
+interval = 30
+enabled = true
+
+[checks.battery]
+interval = 20
+enabled = true
+
+[checks.usb]
+interval = 60
+enabled = true
+
+[checks.pci]
+interval = 60
+enabled = true
+
+[checks.load]
+interval = 5
+enabled = true
+
+[checks.camera]
+interval = 30
+enabled = true
+
+[checks.microphone]
+interval = 30
+enabled = true
+
+[checks.audio]
+interval = 20
+enabled = true
+
+[checks.users]
+interval = 60
+enabled = true
+
+[camera_capture]
+# Automatic photo interval in seconds. Disable to keep the page information-only.
+interval = 25
+enabled = true
+width = 640
+height = 480
+quality = 85
+
+[video_stream]
+# Live MJPEG video stream. Data is sent directly to the browser, not stored.
+interval = 1
+enabled = true
+width = 640
+height = 480
+fps = 5
+quality = 8
+
+[audio_stream]
+# Live audio stream and short recording mode. Recording starts only after a click.
+interval = 1
+enabled = true
+sample_rate = 16000
+channels = 1
+retention_seconds = 60
